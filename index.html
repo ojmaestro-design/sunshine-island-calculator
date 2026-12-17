@@ -7,7 +7,7 @@
 <title>Sunshine Calculator: free Sunshine Island calculator</title>
 <!-- V104: Browse products list, one saved card per product with a size strip, sizes green (can do) / grey (not yet); V92 (test 92): plain wording, ? panels, My buildings sections, Teal/Black/Light looks, separate quick-sum lines, shelter box fixed, undo stays 30 s; V91 jump highlight + bottom tabs and Back to top; V90 (checked at 340 to 430 px) slim status line + one Jump to drop-down on the island row; V89 island list folded, singular names, island remembered; V88 island-in-use line on My buildings; V87 reopen on the last tab used; V85 test build number in header chip; V84 Load my saved island button in the jump row; V83 no-building answer shows the scenario; V82 storage hint + link to My buildings on cruise cards; V81 jump links, None, reset ready counts, points totals; V80 Full now on Cruise cards; V79 warehouse box tidy; V78 warehouse wording; V77 card note shows number not code; V76 load-island keeps cards/layouts/runes; V75 undo bar sticky at the bottom; V74 2 Nov 2026: fields card, tab order, sticky picker, cruise rules v2, shortest-crop-first when a count is lowered -->
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="build" content="234">
+<meta name="build" content="235">
 <meta name="description" content="Free calculator for Sunshine Island: see which Cruise tasks you can do in the time and what you can make for your guild project, worked out from your own buildings, Library levels and runes. Fan-made, no sign-up.">
 <!-- test 223: link preview text (Discord, Facebook, Google) -->
 <meta property="og:type" content="website"><meta property="og:site_name" content="OJ Maestro"><meta property="og:title" content="Sunshine Calculator: free Sunshine Island calculator"><meta property="og:description" content="Free calculator for Sunshine Island: see which Cruise tasks you can do in the time and what you can make for your guild project, worked out from your own buildings, Library levels and runes. Fan-made, no sign-up."><meta property="og:url" content="https://ojmaestro-design.github.io/sunshine-island-calculator/"><meta property="og:image" content="https://ojmaestro-design.github.io/sunshine-island-calculator/icon-192.png"><meta name="twitter:card" content="summary">
@@ -700,7 +700,7 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{f
   <div id="feedback"></div>
   <p class="footer"><span class="meonly"><a href="#data">Data &amp; flags</a> · <button class="linkbtn" data-act="widthchk">Width check</button> · </span><button class="linkbtn" data-act="walkshow">Set-up guide</button> · <button class="linkbtn" data-act="key" aria-expanded="false" id="keybtn">How accurate are the numbers?</button></p>
   <div id="keyline"></div>
-  <p class="footer" style="margin-top:6px">Beta&nbsp;0.1 · test&nbsp;234 · data up to the 17&nbsp;Dec&nbsp;2026 game update (Toymaker) · ©&nbsp;2026 OJ&nbsp;Maestro</p>
+  <p class="footer" style="margin-top:6px">Beta&nbsp;0.1 · test&nbsp;235 · data up to the 17&nbsp;Dec&nbsp;2026 game update (Toymaker) · ©&nbsp;2026 OJ&nbsp;Maestro</p>
   <p class="footer" style="margin-top:0">Unofficial fan tool. Not made by, or connected to, the game's developers.</p>
   <div id="footlogo" class="footlogo"></div>
   <p class="totop"><button type="button" class="btn ghost small" data-act="totop">↑ Back to top</button></p>
@@ -2232,7 +2232,15 @@ function render(){state.gWelcome=false;try{closePick();pairClear()}catch(_){}
    else if(['buildings','guild','cruise','lookup','leader'].includes(t)&&!(t==='buildings'&&state.bsec==='save')){const bn=bkNag();if(bn)$('#panel').insertAdjacentHTML('afterbegin',bn)}}
   const isl=t==='buildings'?state.bIsland:t==='lookup'?(state.lookup||{}).island:null;
   if(isl)document.querySelectorAll('#panel .card').forEach((c)=>c.classList.add('isl-'+String(isl).toLowerCase()));
+
+  updBar();
 }
+/* test 235: one-off bar after a game update, for players who already have buildings saved. Change UPD (id + words) at the next game update and it shows again. */
+const UPD={id:'17dec2026',text:'<b>Game update, 17 Dec:</b> new Toymaker on Haven, Silk fan in the Gift Workshop and 5 new Library books. Please check your Library and your buildings are up to date, so the numbers stay right.'};
+function updBar(){/* new players (no buildings when the page opened) enter fresh data, so they never get this bar */
+  if(state.updElig===undefined){state.updElig=!!setup.groups.length;if(!state.updElig){try{localStorage.setItem('sunshine_updseen_v1',UPD.id)}catch(_){}}}
+  if(!state.updElig||state.updHide||document.getElementById('loadbar'))return;let seen='';try{seen=localStorage.getItem('sunshine_updseen_v1')||''}catch(_){}if(seen===UPD.id)return;
+  loadBar(`<p>${UPD.text}</p><div class="row"><button class="btn small" data-act="upd" data-k="lib">Check my Library</button><button class="btn small" data-act="upd" data-k="bld">Check my buildings</button><button class="btn ghost small" data-act="upd" data-k="ok">All up to date</button></div>`)}
 
 /* ---- themed pickers (test 117): replace the phone's own white drop-down pop-ups ---- */
 let tsTarget=null;
@@ -2465,6 +2473,8 @@ document.addEventListener('click',(e)=>{
   if(a==='guideskip'){const g=guideGet();g[b.dataset.k]=1;guideSet(g);render();return}
   if(a==='guidego'&&b.dataset.k==='rune'){const g=guideGet();g.rok=1;delete g.rune;guideSet(g);render();return}
   if(a==='guideback'){const g=guideGet();['lib','bld','rune'].forEach((k)=>delete g[k]);guideSet(g);guideGo();return}
+  if(a==='upd'){const k=b.dataset.k;loadBarClose();state.updHide=true;if(k==='ok'){try{localStorage.setItem('sunshine_updseen_v1',UPD.id)}catch(_){}return}
+    if(k==='lib'){state.libscreen=null;if(location.hash!=='#setup')location.hash='setup';else render()}else{state.bsec='buildings';if(location.hash!=='#buildings')location.hash='buildings';else render()}try{window.scrollTo(0,0)}catch(_){}return}
   if(a==='guidego'){if(b.dataset.k==='lib'){state.libscreen=null;if(location.hash!=='#setup')location.hash='setup';else render()}else{state.bsec='buildings';if(location.hash!=='#buildings')location.hash='buildings';else render()}try{window.scrollTo(0,0)}catch(_){}return}
   if(a==='guideclose'){const g=guideGet();g.done=1;guideSet(g);render();return}
   if(a==='guidetry'){const g=guideGet();g.done=1;guideSet(g);state.bsec='collect';if(location.hash!=='#buildings')location.hash='buildings';else render();try{window.scrollTo(0,0)}catch(_){}return}
