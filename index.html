@@ -7,7 +7,7 @@
 <title>Sunshine Calculator: free Sunshine Island calculator</title>
 <!-- V104: Browse products list, one saved card per product with a size strip, sizes green (can do) / grey (not yet); V92 (test 92): plain wording, ? panels, My buildings sections, Teal/Black/Light looks, separate quick-sum lines, shelter box fixed, undo stays 30 s; V91 jump highlight + bottom tabs and Back to top; V90 (checked at 340 to 430 px) slim status line + one Jump to drop-down on the island row; V89 island list folded, singular names, island remembered; V88 island-in-use line on My buildings; V87 reopen on the last tab used; V85 test build number in header chip; V84 Load my saved island button in the jump row; V83 no-building answer shows the scenario; V82 storage hint + link to My buildings on cruise cards; V81 jump links, None, reset ready counts, points totals; V80 Full now on Cruise cards; V79 warehouse box tidy; V78 warehouse wording; V77 card note shows number not code; V76 load-island keeps cards/layouts/runes; V75 undo bar sticky at the bottom; V74 2 Nov 2026: fields card, tab order, sticky picker, cruise rules v2, shortest-crop-first when a count is lowered -->
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="build" content="233">
+<meta name="build" content="234">
 <meta name="description" content="Free calculator for Sunshine Island: see which Cruise tasks you can do in the time and what you can make for your guild project, worked out from your own buildings, Library levels and runes. Fan-made, no sign-up.">
 <!-- test 223: link preview text (Discord, Facebook, Google) -->
 <meta property="og:type" content="website"><meta property="og:site_name" content="OJ Maestro"><meta property="og:title" content="Sunshine Calculator: free Sunshine Island calculator"><meta property="og:description" content="Free calculator for Sunshine Island: see which Cruise tasks you can do in the time and what you can make for your guild project, worked out from your own buildings, Library levels and runes. Fan-made, no sign-up."><meta property="og:url" content="https://ojmaestro-design.github.io/sunshine-island-calculator/"><meta property="og:image" content="https://ojmaestro-design.github.io/sunshine-island-calculator/icon-192.png"><meta name="twitter:card" content="summary">
@@ -384,8 +384,8 @@ select.tnat{position:absolute!important;width:1px!important;height:1px!important
 .shelbox{display:flex;flex-wrap:wrap;gap:6px 24px;margin:10px 0;padding:8px 10px;border:1px dashed var(--line);border-radius:8px;background:var(--surface2)}
 .shelbox>div{min-width:140px}
 .shelbox .k{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.shgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (max-width:480px){.shgrid{grid-template-columns:1fr}}
+.shgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:640px){.shgrid{grid-template-columns:1fr}}
 /* coloured result strips with a tick */
 .nstrip{display:flex;gap:8px;align-items:flex-start;margin-top:10px;padding:10px 12px;border-radius:8px;border:2px solid var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--surface));color:var(--fg);font-weight:600}
 .nstrip .tick{color:var(--ok);font-weight:800}
@@ -682,6 +682,8 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{f
 .rdyn{display:flex;flex-direction:column;align-items:center;line-height:1.05}.rdyn b{font-size:20px;color:var(--fg)}.rdyn small{font-size:12px;opacity:.85}
 .rdyv{text-align:right;white-space:nowrap}.rdyv b{color:var(--fg)}.rdyhint{margin:4px 0 0}
 @media (max-width:440px){.rdyrow{grid-template-columns:76px 44px 44px 44px}.rdyv{grid-column:1/-1;text-align:right;margin-top:-4px}}
+/* test 234: a shelf with more than 5 books (row 13 after the Toymaker update) wraps its 6th book under the 1st, not into the lock column */
+.shelfrow>.btile:nth-child(7){grid-column-start:2}
 </style>
 <!-- test 173: visitor counter (GoatCounter: no cookies, nothing personal) -->
 <script>/* test 217: opening the ?me=1 link once stops visits from this browser being counted */try{if(/[?&]me=1(&|$)/.test(location.search))localStorage.setItem('skipgc','t')}catch(e){}</script>
@@ -698,7 +700,7 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{f
   <div id="feedback"></div>
   <p class="footer"><span class="meonly"><a href="#data">Data &amp; flags</a> · <button class="linkbtn" data-act="widthchk">Width check</button> · </span><button class="linkbtn" data-act="walkshow">Set-up guide</button> · <button class="linkbtn" data-act="key" aria-expanded="false" id="keybtn">How accurate are the numbers?</button></p>
   <div id="keyline"></div>
-  <p class="footer" style="margin-top:6px">Beta&nbsp;0.1 · test&nbsp;233 · data from the 28&nbsp;Oct&nbsp;2026 game update, checked against game&nbsp;1.3.40309 · ©&nbsp;2026 OJ&nbsp;Maestro</p>
+  <p class="footer" style="margin-top:6px">Beta&nbsp;0.1 · test&nbsp;234 · data up to the 17&nbsp;Dec&nbsp;2026 game update (Toymaker) · ©&nbsp;2026 OJ&nbsp;Maestro</p>
   <p class="footer" style="margin-top:0">Unofficial fan tool. Not made by, or connected to, the game's developers.</p>
   <div id="footlogo" class="footlogo"></div>
   <p class="totop"><button type="button" class="btn ghost small" data-act="totop">↑ Back to top</button></p>
@@ -717,7 +719,7 @@ const pretty=(id)=>{const s=String(id).replace(/_/g,' ');return s.charAt(0).toUp
 const PLU={feather:'Feathers',cup_of_coffee:'Cups',silk_cocoon:'Silk cocoons',bolt_of_silk:'Bolts of silk'};
 const plu=(id)=>PLU[id]||pretty(id);
 /* test 169: plural word for an amount ("3 jackets", "6 cups of coffee"); products that are not counted one by one stay as they are */
-const PLN={feather:'feathers',cup_of_coffee:'cups',silk_cocoon:'silk cocoons',bolt_of_silk:'bolts of silk',gold_ingot:'gold ingots',copper_ingot:'copper ingots',iron_ingot:'iron ingots',embroidered_tunic:'embroidered tunics',curtain:'curtains',ornamental_katana:'ornamental katanas',cotton_roll:'cotton rolls',iced_coffee:'iced coffees',poncho:'ponchos',hammock:'hammocks',marimba:'marimbas',gong:'gongs',jacket:'jackets',quilt:'quilts',longcase_clock:'longcase clocks',breakfast:'breakfasts'};
+const PLN={feather:'feathers',cup_of_coffee:'cups',silk_cocoon:'silk cocoons',bolt_of_silk:'bolts of silk',gold_ingot:'gold ingots',copper_ingot:'copper ingots',iron_ingot:'iron ingots',embroidered_tunic:'embroidered tunics',curtain:'curtains',ornamental_katana:'ornamental katanas',cotton_roll:'cotton rolls',iced_coffee:'iced coffees',poncho:'ponchos',hammock:'hammocks',marimba:'marimbas',gong:'gongs',jacket:'jackets',quilt:'quilts',longcase_clock:'longcase clocks',breakfast:'breakfasts',teddy_bear:'teddy bears',toy_carousel:'toy carousels',tin_soldier:'tin soldiers',kite:'kites',silk_fan:'silk fans'};
 /* test 176: cup of coffee is shown as "Cups" (what guilds call them); Library books and Cruise cards keep the game's own wording */
 const pn=(id)=>id==='cup_of_coffee'?'Cups':pretty(id);
 const amtName=(id,n)=>n===1?(id==='cup_of_coffee'?'cup':pretty(id).toLowerCase()):(PLN[id]||pretty(id).toLowerCase());
@@ -726,9 +728,9 @@ const inName=(id)=>{const m=String(id).match(/^unidentified_input_.*_(\d+)$/);if
 /* Fill these in when ready; empty values stay hidden. */
 const SITE={logo:'',footlogo:'oj-maestro-logo.png',made:'Made by OJ Maestro',coffee:'https://buymeacoffee.com/ojmaestro',email:'hello.ojmaestro@gmail.com',feedback:'Beta: if a number looks different from the game, something is unclear, or you have an idea for a new feature, please send feedback. If a Cruise card is not in the calculator, please send a screenshot.',discord:'ojmaestro'};
 /* Player level at which each building unlocks. From Jo's Your Journey bar, 4 Nov 2026 (levels 1 to 58). Used only for the tick list. */
-const UNLOCK={field:1,cow_shed:1,windmill:2,feed_mill:3,bakery:4,silo:6,pine_nursery:7,plantation:8,ostrich_farm:9,coffee_brewery:11,spinning_works:15,mine:16,bamboo_nursery:17,cotton_weaver:19,diner:21,foundry:23,goat_farm:25,palm_nursery:26,gold_forge:27,silk_weaver:29,copper_forge:31,iron_forge:33,bar:35,rice_field:37,food_stand:39,tailor:42,seamstress:45,garment_maker:48,crafting_workshop:51,instrument_maker:54,gift_workshop:57};
+const UNLOCK={field:1,cow_shed:1,windmill:2,feed_mill:3,bakery:4,silo:6,pine_nursery:7,plantation:8,ostrich_farm:9,coffee_brewery:11,spinning_works:15,mine:16,bamboo_nursery:17,cotton_weaver:19,diner:21,foundry:23,goat_farm:25,palm_nursery:26,gold_forge:27,silk_weaver:29,copper_forge:31,iron_forge:33,bar:35,rice_field:37,food_stand:39,tailor:42,seamstress:45,garment_maker:48,crafting_workshop:51,instrument_maker:54,gift_workshop:57,toymaker:34};
 /* test 191: player level at which a PRODUCT unlocks, when later than its building. From claude/BUILDING_UNLOCK_LEVELS_4nov.md (Jo's Your Journey bar, 4 Nov 2026, and the game's news for 67/72/90). */
-const PUNLOCK={daisies:3,corn:6,fertilizer:6,ostrich_feed:9,ground_coffee:10,cotton:13,silk_cocoon:14,copper_ore:18,silk_thread:18,iron_ore:20,shelter_feed:21,carrots:22,copper_ingot:24,goat_feed:25,iron_ingot:28,bamboo_rice:46,quilt:58,curtain:67,gong:72,hammock:90};
+const PUNLOCK={daisies:3,corn:6,fertilizer:6,ostrich_feed:9,ground_coffee:10,cotton:13,silk_cocoon:14,copper_ore:18,silk_thread:18,iron_ore:20,shelter_feed:21,carrots:22,copper_ingot:24,goat_feed:25,iron_ingot:28,bamboo_rice:46,quilt:58,curtain:67,gong:72,hammock:90,toy_carousel:38,tin_soldier:61,silk_fan:80,kite:84};
 function plvl(){const ok=(v)=>v>=1&&v<=200;if(setup&&ok(setup.playerLevel))return setup.playerLevel;let v=null;try{v=parseInt(localStorage.getItem('sunshine_playerlevel_v1'),10)}catch(_){}return ok(v)?v:null}
 function pLock(id){const lv=PUNLOCK[id];if(!lv)return null;const pl=plvl();return {lv,pl,locked:pl!=null&&pl<lv}}
 /* test 221: every list of products follows the player level, like the Cruise tab: recipes above it are left out; with no level set they are kept and marked */
@@ -743,7 +745,7 @@ let files=null,model=null,setup=null,integ=null,state={},uid=1;
 const qh=(html)=>`<details class="qh"><summary aria-label="More about this">?</summary><div class="helpbox">${html}</div></details>`;
 const hline=(text,help)=>`<div class="hline"><span class="sub">${text}</span>${help?qh(help):''}</div>`;
 /* Animal Shelter: animal for each product (Jo confirmed 2 Nov 17:46) */
-const ANIMAL={pine_wood:'Elephants',cup_of_coffee:'Sloths',bamboo:'Pandas',cashmere:'Alpacas'};
+const ANIMAL={pine_wood:'Elephants',cup_of_coffee:'Sloths',bamboo:'Pandas',cashmere:'Alpacas',bolt_of_silk:'Deer'};
 const shLabel=(p)=>ANIMAL[p]?ANIMAL[p]+' - '+pretty(p):pretty(p);
 
 /* ---- formatting ---- */
@@ -2055,7 +2057,7 @@ function renderSetup(){
   else if(lt==='delivery')html+=`<div style="margin:10px 0 0;min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;border:1px dashed var(--line);border-radius:8px"><p class="sub" style="margin:0">The Delivery tab in the game is not used by this calculator, so there is nothing to enter here. Out of scope for now.</p></div>`;
   else if(lt==='shelter'){
     const gt=(n,w)=>`<div class="btile grey" aria-label="${n}, ${w}, not used yet"><span class="bn">${n}</span><span class="bv">${w}</span><span class="bl sm">Not used yet</span></div>`;
-    html+=`<p class="sub" style="margin:8px 0 6px">Laid out like the game's Shelter tab. Only Shelter feed is used by the calculator. The greyed books are shown so the tab matches the game.</p><div class="shelfrow"><span class="rn"></span>${gt('Elephants','Pine wood')}${gt('Sloths','Cup of coffee')}</div><div class="shelfrow"><span class="rn"></span>${gt('Pandas','Bamboo')}${gt('Alpacas','Cashmere')}${(rows.x||[]).map(tile).join('')}</div>`}
+    html+=`<p class="sub" style="margin:8px 0 6px">Laid out like the game's Shelter tab. Only Shelter feed is used by the calculator. The greyed books are shown so the tab matches the game.</p><div class="shelfrow"><span class="rn"></span>${gt('Elephants','Pine wood')}${gt('Sloths','Cup of coffee')}</div><div class="shelfrow"><span class="rn"></span>${gt('Pandas','Bamboo')}${gt('Alpacas','Cashmere')}${(rows.x||[]).map(tile).join('')}</div><div class="shelfrow"><span class="rn"></span>${gt('Deer','Bolt of silk')}</div>`}
   else{html+=`<div class="shelfkey"><span class="k-haven">Haven</span><span class="k-tropicalis">Tropicalis</span><span class="k-jade">Jade</span><span class="k-brown">Manure, all islands</span></div>`;
   order.forEach((r)=>{const ids=rows[r];const used=order.some((q)=>q>=r&&rows[q].some((id)=>C.libLevel(model,setup,id)>0));const lock=!used&&order.some((q)=>q<=r&&setup.shelfLocked&&setup.shelfLocked[q]);
     html+=`<div class="shelfrow${lock?' locked':''}"><button type="button" class="lockbtn" data-act="shelflock" data-r="${r}" aria-pressed="${lock}"${used?' disabled title="This shelf, or a later one, has levels set, so it is already unlocked."':''} aria-label="Shelf ${r}: ${used?'unlocked (has levels set)':lock?'locked. Tap to unlock':'unlocked. Tap to lock'}"><span>${r}</span><svg viewBox="0 0 24 24" aria-hidden="true">${lock?'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>':'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7-2.6"/>'}</svg></button>${ids.map(tile).join('')}</div>`});

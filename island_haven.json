@@ -2988,6 +2988,449 @@
    ]
   },
   {
+   "producer_id": "toymaker",
+   "library_name": "Toymakers",
+   "island": "haven",
+   "category": "processing",
+   "max_level": 12,
+   "max_level_source": "Lvl 12 is the last row on all four product tables (17 Dec 2026); building max not otherwise confirmed",
+   "modes": "none",
+   "has_batch_slider": "no (no stack/cycles column on any of the four tables, 17 Dec 2026)",
+   "product_tabs_checked": [
+    "teddy_bear",
+    "toy_carousel",
+    "tin_soldier",
+    "kite"
+   ],
+   "max_owned": "no_limit_shown",
+   "build_card": {
+    "cost_coins": 1690000,
+    "build_time": "43m 20s",
+    "footprint": "6x9",
+    "workers": 3,
+    "seen": "17 Dec 2026 IMG_4180"
+   },
+   "tables": [
+    {
+     "producer_id": "toymaker",
+     "product_id": "teddy_bear",
+     "mode": "none",
+     "value_type": "displayed_output",
+     "library_bonus_assumed": 0,
+     "library_bonus_source": "teddy_bear_bonus_vol_1 shown 0/5 for Jo on 17 Dec 2026, so recorded output includes +0",
+     "inputs": [
+      {
+       "product_id": "cashmere",
+       "qty": 15
+      },
+      {
+       "product_id": "feather",
+       "qty": 50
+      },
+      {
+       "product_id": "coins",
+       "qty": 1747
+      }
+     ],
+     "cycle_minutes": 120,
+     "levels": [
+      {
+       "level": 1,
+       "status": "seen",
+       "output_qty": 15,
+       "xp": 28
+      },
+      {
+       "level": 2,
+       "status": "seen",
+       "output_qty": 18,
+       "xp": 35
+      },
+      {
+       "level": 3,
+       "status": "seen",
+       "output_qty": 22,
+       "xp": 43
+      },
+      {
+       "level": 4,
+       "status": "seen",
+       "output_qty": 26,
+       "xp": 54
+      },
+      {
+       "level": 5,
+       "status": "seen",
+       "output_qty": 31,
+       "xp": 66
+      },
+      {
+       "level": 6,
+       "status": "seen",
+       "output_qty": 37,
+       "xp": 82
+      },
+      {
+       "level": 7,
+       "status": "seen",
+       "output_qty": 45,
+       "xp": 102
+      },
+      {
+       "level": 8,
+       "status": "seen",
+       "output_qty": 54,
+       "xp": 125
+      },
+      {
+       "level": 9,
+       "status": "seen",
+       "output_qty": 64,
+       "xp": 155
+      },
+      {
+       "level": 10,
+       "status": "seen",
+       "output_qty": 77,
+       "xp": 191
+      },
+      {
+       "level": 11,
+       "status": "seen",
+       "output_qty": 93,
+       "xp": 235
+      },
+      {
+       "level": 12,
+       "status": "seen",
+       "output_qty": 111,
+       "xp": 290
+      }
+     ],
+     "seen_count": 12,
+     "estimated_count": 0,
+     "estimated_levels": [],
+     "not_yet_seen_levels": [],
+     "inputs_seen_all_levels": true,
+     "inputs_seen_note": "coins and items the same on every row of the game table (seen 17 Dec 2026)",
+     "notes": "Seen 17 Dec 2026 (IMG_4167-4169). Inputs named by Jo 17 Dec 11:00: cashmere and feathers. Unlocks at player level 34 (official Facebook post 12 Dec)."
+    },
+    {
+     "producer_id": "toymaker",
+     "product_id": "toy_carousel",
+     "mode": "none",
+     "value_type": "displayed_output",
+     "library_bonus_assumed": 0,
+     "library_bonus_source": "toy_carousel_bonus_vol_1 shown 0/5 for Jo on 17 Dec 2026, so recorded output includes +0",
+     "inputs": [
+      {
+       "product_id": "copper_sheets",
+       "qty": 15
+      },
+      {
+       "product_id": "pine_wood",
+       "qty": 90
+      },
+      {
+       "product_id": "coins",
+       "qty": 6989
+      }
+     ],
+     "cycle_minutes": 480,
+     "levels": [
+      {
+       "level": 1,
+       "status": "seen",
+       "output_qty": 30,
+       "xp": 87
+      },
+      {
+       "level": 2,
+       "status": "seen",
+       "output_qty": 36,
+       "xp": 106
+      },
+      {
+       "level": 3,
+       "status": "seen",
+       "output_qty": 43,
+       "xp": 128
+      },
+      {
+       "level": 4,
+       "status": "seen",
+       "output_qty": 52,
+       "xp": 156
+      },
+      {
+       "level": 5,
+       "status": "seen",
+       "output_qty": 62,
+       "xp": 189
+      },
+      {
+       "level": 6,
+       "status": "seen",
+       "output_qty": 75,
+       "xp": 229
+      },
+      {
+       "level": 7,
+       "status": "seen",
+       "output_qty": 90,
+       "xp": 278
+      },
+      {
+       "level": 8,
+       "status": "seen",
+       "output_qty": 107,
+       "xp": 337
+      },
+      {
+       "level": 9,
+       "status": "seen",
+       "output_qty": 129,
+       "xp": 408
+      },
+      {
+       "level": 10,
+       "status": "seen",
+       "output_qty": 155,
+       "xp": 495
+      },
+      {
+       "level": 11,
+       "status": "seen",
+       "output_qty": 186,
+       "xp": 601
+      },
+      {
+       "level": 12,
+       "status": "seen",
+       "output_qty": 223,
+       "xp": 728
+      }
+     ],
+     "seen_count": 12,
+     "estimated_count": 0,
+     "estimated_levels": [],
+     "not_yet_seen_levels": [],
+     "inputs_seen_all_levels": true,
+     "inputs_seen_note": "coins and items the same on every row of the game table (seen 17 Dec 2026)",
+     "notes": "Seen 17 Dec 2026 (IMG_4170-4173). Inputs named by Jo 17 Dec 11:00: copper sheets and pine wood. Unlocks at player level 38 (Facebook post 12 Dec)."
+    },
+    {
+     "producer_id": "toymaker",
+     "product_id": "tin_soldier",
+     "mode": "none",
+     "value_type": "displayed_output",
+     "library_bonus_assumed": 0,
+     "library_bonus_source": "tin_soldier_bonus_vol_1 shown 0/5 for Jo on 17 Dec 2026, so recorded output includes +0",
+     "inputs": [
+      {
+       "product_id": "iron_sheets",
+       "qty": 10
+      },
+      {
+       "product_id": "feather",
+       "qty": 150
+      },
+      {
+       "product_id": "coins",
+       "qty": 874
+      }
+     ],
+     "cycle_minutes": 30,
+     "levels": [
+      {
+       "level": 1,
+       "status": "seen",
+       "output_qty": 20,
+       "xp": 9
+      },
+      {
+       "level": 2,
+       "status": "seen",
+       "output_qty": 24,
+       "xp": 12
+      },
+      {
+       "level": 3,
+       "status": "seen",
+       "output_qty": 29,
+       "xp": 16
+      },
+      {
+       "level": 4,
+       "status": "seen",
+       "output_qty": 35,
+       "xp": 21
+      },
+      {
+       "level": 5,
+       "status": "seen",
+       "output_qty": 41,
+       "xp": 27
+      },
+      {
+       "level": 6,
+       "status": "seen",
+       "output_qty": 50,
+       "xp": 35
+      },
+      {
+       "level": 7,
+       "status": "seen",
+       "output_qty": 60,
+       "xp": 45
+      },
+      {
+       "level": 8,
+       "status": "seen",
+       "output_qty": 72,
+       "xp": 57
+      },
+      {
+       "level": 9,
+       "status": "seen",
+       "output_qty": 86,
+       "xp": 73
+      },
+      {
+       "level": 10,
+       "status": "seen",
+       "output_qty": 103,
+       "xp": 93
+      },
+      {
+       "level": 11,
+       "status": "seen",
+       "output_qty": 124,
+       "xp": 118
+      },
+      {
+       "level": 12,
+       "status": "seen",
+       "output_qty": 149,
+       "xp": 149
+      }
+     ],
+     "seen_count": 12,
+     "estimated_count": 0,
+     "estimated_levels": [],
+     "not_yet_seen_levels": [],
+     "inputs_seen_all_levels": true,
+     "inputs_seen_note": "coins and items the same on every row of the game table (seen 17 Dec 2026)",
+     "notes": "Seen 17 Dec 2026 (IMG_4174-4176), tab locked for Jo. Inputs named by Jo 17 Dec 11:00: iron sheets and feathers. Unlocks at player level 61 (Facebook post 12 Dec)."
+    },
+    {
+     "producer_id": "toymaker",
+     "product_id": "kite",
+     "mode": "none",
+     "value_type": "displayed_output",
+     "library_bonus_assumed": 0,
+     "library_bonus_source": "kite_bonus_vol_1 shown 0/5 for Jo on 17 Dec 2026, so recorded output includes +0",
+     "inputs": [
+      {
+       "product_id": "cotton_roll",
+       "qty": 125
+      },
+      {
+       "product_id": "pine_wood",
+       "qty": 250
+      },
+      {
+       "product_id": "coins",
+       "qty": 6989
+      }
+     ],
+     "cycle_minutes": 240,
+     "levels": [
+      {
+       "level": 1,
+       "status": "seen",
+       "output_qty": 50,
+       "xp": 49
+      },
+      {
+       "level": 2,
+       "status": "seen",
+       "output_qty": 60,
+       "xp": 60
+      },
+      {
+       "level": 3,
+       "status": "seen",
+       "output_qty": 72,
+       "xp": 73
+      },
+      {
+       "level": 4,
+       "status": "seen",
+       "output_qty": 86,
+       "xp": 90
+      },
+      {
+       "level": 5,
+       "status": "seen",
+       "output_qty": 104,
+       "xp": 110
+      },
+      {
+       "level": 6,
+       "status": "seen",
+       "output_qty": 124,
+       "xp": 134
+      },
+      {
+       "level": 7,
+       "status": "seen",
+       "output_qty": 149,
+       "xp": 164
+      },
+      {
+       "level": 8,
+       "status": "seen",
+       "output_qty": 179,
+       "xp": 201
+      },
+      {
+       "level": 9,
+       "status": "seen",
+       "output_qty": 215,
+       "xp": 245
+      },
+      {
+       "level": 10,
+       "status": "seen",
+       "output_qty": 258,
+       "xp": 299
+      },
+      {
+       "level": 11,
+       "status": "seen",
+       "output_qty": 310,
+       "xp": 365
+      },
+      {
+       "level": 12,
+       "status": "seen",
+       "output_qty": 372,
+       "xp": 446
+      }
+     ],
+     "seen_count": 12,
+     "estimated_count": 0,
+     "estimated_levels": [],
+     "not_yet_seen_levels": [],
+     "inputs_seen_all_levels": true,
+     "inputs_seen_note": "coins and items the same on every row of the game table (seen 17 Dec 2026)",
+     "notes": "Seen 17 Dec 2026 (IMG_4177-4179), tab locked for Jo. Inputs named by Jo 17 Dec 11:00: cotton roll and pine wood. Unlocks at player level 84 (Facebook post 12 Dec)."
+    }
+   ],
+   "notes": "NEW BUILDING, game update live 17 Dec 2026. Building unlock taken as player level 34 (its first product, Teddy bear, per the official Facebook post 12 Dec): UNCONFIRMED as the building's own unlock level."
+  },
+  {
    "producer_id": "tailor",
    "library_name": "Tailors",
    "island": "haven",
@@ -6199,8 +6642,8 @@
   }
  ],
  "totals": {
-  "tables": 31,
-  "rows_seen": 509,
+  "tables": 35,
+  "rows_seen": 557,
   "rows_estimated": 0
  },
  "checklist": [
@@ -6249,6 +6692,14 @@
    "tables": 1,
    "max_level": 13,
    "rows_seen": 13,
+   "rows_estimated": 0,
+   "ticked": true
+  },
+  {
+   "producer_id": "toymaker",
+   "tables": 4,
+   "max_level": 12,
+   "rows_seen": 48,
    "rows_estimated": 0,
    "ticked": true
   },

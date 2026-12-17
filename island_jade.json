@@ -5140,7 +5140,8 @@
    "modes": "none",
    "has_batch_slider": "no (SEEN 8 Nov 2026: a guildmate's Gift workshop table, Lvl 1-8, has no stack column; the Foundry table has one)",
    "product_tabs_checked": [
-    "ornamental_katana"
+    "ornamental_katana",
+    "silk_fan"
    ],
    "max_owned": "no fixed cap; limited by hammers (user_stated)",
    "tables": [
@@ -5216,14 +5217,95 @@
      "notes": "building is locked (unlocks at player level 57) but the panel table opens. The wood input is pine_wood (user_stated 2026-10-26 22:48, identified from the icon; Library has pine_wood_bonus_vol_1)",
      "inputs_seen_all_levels": true,
      "inputs_seen_note": "2026-11-02 23:00 user_stated by Jo: the item amounts (what the building uses) are the same at every level; only coins, time or output change."
+    },
+    {
+     "producer_id": "gift_workshop",
+     "product_id": "silk_fan",
+     "mode": "none",
+     "value_type": "displayed_output",
+     "library_bonus_assumed": 0,
+     "library_bonus_source": "silk_fan_bonus_vol_1 shown 0/5 for Jo on 17 Dec 2026, so recorded output includes +0",
+     "inputs": [
+      {
+       "product_id": "bolt_of_silk",
+       "qty": 30
+      },
+      {
+       "product_id": "bamboo",
+       "qty": 400
+      },
+      {
+       "product_id": "coins",
+       "qty": 1224
+      }
+     ],
+     "cycle_minutes": 180,
+     "levels": [
+      {
+       "level": 1,
+       "status": "seen",
+       "output_qty": 30,
+       "xp": 39
+      },
+      {
+       "level": 2,
+       "status": "seen",
+       "output_qty": 36,
+       "xp": 48
+      },
+      {
+       "level": 3,
+       "status": "seen",
+       "output_qty": 43,
+       "xp": 59
+      },
+      {
+       "level": 4,
+       "status": "seen",
+       "output_qty": 52,
+       "xp": 73
+      },
+      {
+       "level": 5,
+       "status": "seen",
+       "output_qty": 62,
+       "xp": 89
+      },
+      {
+       "level": 6,
+       "status": "seen",
+       "output_qty": 75,
+       "xp": 109
+      },
+      {
+       "level": 7,
+       "status": "seen",
+       "output_qty": 90,
+       "xp": 134
+      },
+      {
+       "level": 8,
+       "status": "seen",
+       "output_qty": 107,
+       "xp": 165
+      }
+     ],
+     "seen_count": 8,
+     "estimated_count": 0,
+     "estimated_levels": [],
+     "not_yet_seen_levels": [],
+     "inputs_seen_all_levels": true,
+     "inputs_seen_note": "coins and items the same on every row of the game table (seen 17 Dec 2026)",
+     "notes": "Seen 17 Dec 2026 (IMG_4185-4186), tab locked for Jo. Inputs named by Jo 17 Dec 11:15: bolt of silk and bamboo. Max level 8 (Jo 11:15). Unlocks at player level 80 (Facebook post 12 Dec). The pre-release sneak-peek card (6,156 coins, iron sheets 30, pine wood 400) is superseded by the live game. Coin cost 1,224 is as shown to Jo; happiness penalty set to 95% to match the Ornamental katana table in the same building (UNCONFIRMED for this capture).",
+     "coin_inputs_include_happiness_penalty_pct": 95
     }
    ],
-   "notes": "single tab only (user_stated 22:28)"
+   "notes": "single tab only (user_stated 22:28) | 17 Dec 2026: Silk fan tab added (2nd tab)."
   }
  ],
  "totals": {
-  "tables": 37,
-  "rows_seen": 460,
+  "tables": 38,
+  "rows_seen": 468,
   "rows_estimated": 0
  },
  "seed_mode_ratios_HYPOTHESIS": {

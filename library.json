@@ -57,7 +57,8 @@
   "update_2026_10_28_1946": "Added shelter_feed_bonus_vol_1 (Feed Mill, Volume I, 5 levels +2 +4 +6 +8 +10) from Jo's Overview screenshot. Library now has a Shelter tab (new). Jo's level not shown, not stored.",
   "update_2026_10_29_0107": "From Jo's library screenshots 29 Oct 00:54-01:07 (game 1.3.40251): Bolt of silk max level 3 (+3 at level 3); Bamboo rice book located on shelf row 13 (4th book); Shelter feed player level 0/5 recorded; four Shelter animal bonus books recorded as reference in shelter_animal_bonuses (percentages, not used). Jo's levels and shelf rows in the 9 compared rows were unchanged.",
   "update_2026_10_29_0112": "Shelter row 2 lock text read from the game (see shelter_animal_bonuses._shelf_lock). Shelf rows 1-3 and the visible parts of rows 4-6 re-seen: same books, order and levels as stored.",
-  "update_2026_11_01": "Gold ore Vol 2 levels 1-4 filled (+2 +4 +6 +8 +10) from Jo's Overview screenshot, Volume II."
+  "update_2026_11_01": "Gold ore Vol 2 levels 1-4 filled (+2 +4 +6 +8 +10) from Jo's Overview screenshot, Volume II.",
+  "update_2026_12_17": "Toymaker update: added teddy_bear, toy_carousel, tin_soldier, kite (Toymakers, Haven) and silk_fan (Gift Workshops, Jade) Volume I books, Lvl 1-5. Re-checked hammock, gong and quilt: match. Shelter tab row 3: new Deer bolt of silk book (reference only)."
  },
  "game_upgrades": {
   "cow_feed_bonus_vol_1": {
@@ -860,6 +861,76 @@
    "effect_format": "bare +N as shown in game; flat additive is HYPOTHESIS; unit UNCONFIRMED",
    "source": "screenshot 28 Oct 2026 19:46 (Shelter tab, Overview), post-28-Oct update; the Shelter tab is new",
    "note": "Jo's level 0/5 seen 29 Oct 00:54; Overview table Lvl 1 +2, 2 +4, 3 +6, 4 +8, 5 +10 matches (01:07)."
+  },
+  "teddy_bear_bonus_vol_1": {
+   "building": "Toymakers",
+   "island": "Haven",
+   "max_level": 5,
+   "levels": {
+    "1": "+2",
+    "2": "+3",
+    "3": "+5",
+    "4": "+6",
+    "5": "+8"
+   },
+   "effect_format": "bare +N as shown in game; flat additive is HYPOTHESIS (supported by iron_sheets before/after test only); unit UNCONFIRMED",
+   "source": "screenshot 17 Dec 2026 (Library overview, Volume I, Lvl 1-5), Toymaker update"
+  },
+  "toy_carousel_bonus_vol_1": {
+   "building": "Toymakers",
+   "island": "Haven",
+   "max_level": 5,
+   "levels": {
+    "1": "+3",
+    "2": "+6",
+    "3": "+9",
+    "4": "+12",
+    "5": "+15"
+   },
+   "effect_format": "bare +N as shown in game; flat additive is HYPOTHESIS (supported by iron_sheets before/after test only); unit UNCONFIRMED",
+   "source": "screenshot 17 Dec 2026 (Library overview, Volume I, Lvl 1-5), Toymaker update"
+  },
+  "tin_soldier_bonus_vol_1": {
+   "building": "Toymakers",
+   "island": "Haven",
+   "max_level": 5,
+   "levels": {
+    "1": "+2",
+    "2": "+4",
+    "3": "+6",
+    "4": "+8",
+    "5": "+10"
+   },
+   "effect_format": "bare +N as shown in game; flat additive is HYPOTHESIS (supported by iron_sheets before/after test only); unit UNCONFIRMED",
+   "source": "screenshot 17 Dec 2026 (Library overview, Volume I, Lvl 1-5), Toymaker update"
+  },
+  "silk_fan_bonus_vol_1": {
+   "building": "Gift Workshops",
+   "island": "Jade",
+   "max_level": 5,
+   "levels": {
+    "1": "+3",
+    "2": "+6",
+    "3": "+9",
+    "4": "+12",
+    "5": "+15"
+   },
+   "effect_format": "bare +N as shown in game; flat additive is HYPOTHESIS (supported by iron_sheets before/after test only); unit UNCONFIRMED",
+   "source": "screenshot 17 Dec 2026 (Library overview, Volume I, Lvl 1-5), Toymaker update"
+  },
+  "kite_bonus_vol_1": {
+   "building": "Toymakers",
+   "island": "Haven",
+   "max_level": 5,
+   "levels": {
+    "1": "+5",
+    "2": "+10",
+    "3": "+15",
+    "4": "+20",
+    "5": "+25"
+   },
+   "effect_format": "bare +N as shown in game; flat additive is HYPOTHESIS (supported by iron_sheets before/after test only); unit UNCONFIRMED",
+   "source": "screenshot 17 Dec 2026 (Library overview, Volume I, Lvl 1-5), Toymaker update"
   }
  },
  "player_levels": {
@@ -1173,6 +1244,36 @@
    "max": 5,
    "shelf": "Shelter tab, row 2, 3rd book",
    "note": "0/5 seen 29 Oct 00:54 (Shelter tab). Level 1 +2 up to Level 5 +10 confirmed in the Overview table 01:07."
+  },
+  "teddy_bear_bonus_vol_1": {
+   "current": 0,
+   "max": 5,
+   "shelf_row": 13,
+   "note": "17 Dec 2026: shelf row taken from the game screenshot (book sits after the Bamboo rice book); exact row UNCONFIRMED"
+  },
+  "toy_carousel_bonus_vol_1": {
+   "current": 0,
+   "max": 5,
+   "shelf_row": 13,
+   "note": "17 Dec 2026: shelf row taken from the game screenshot (book sits after the Bamboo rice book); exact row UNCONFIRMED"
+  },
+  "tin_soldier_bonus_vol_1": {
+   "current": 0,
+   "max": 5,
+   "shelf_row": 17,
+   "locked_until_player_level": 72
+  },
+  "silk_fan_bonus_vol_1": {
+   "current": 0,
+   "max": 5,
+   "shelf_row": 18,
+   "locked_until_player_level": 84
+  },
+  "kite_bonus_vol_1": {
+   "current": 0,
+   "max": 5,
+   "shelf_row": 18,
+   "locked_until_player_level": 84
   }
  },
  "shelter_animal_bonuses": {
@@ -1224,6 +1325,15 @@
    "player_current": 0,
    "shelf": "Shelter tab, row 2, 2nd book (row 2 is locked until 5 more research levels are finished on the upper shelf)"
   },
-  "_shelf_lock": "Shelter row 2 lock label '0/5'; game message seen 29 Oct 01:12: 'Finish 5 more research from the upper shelves'. Jo 0/5 so far (row 2 books were still selectable on screen, so the lock may only be a progress counter: UNCONFIRMED)."
+  "_shelf_lock": "Shelter row 2 lock label '0/5'; game message seen 29 Oct 01:12: 'Finish 5 more research from the upper shelves'. Jo 0/5 so far (row 2 books were still selectable on screen, so the lock may only be a progress counter: UNCONFIRMED).",
+  "deer_bolt_of_silk_bonus_vol_1": {
+   "label": "Deer: Bolt of silk bonus I",
+   "effect": "Increases the bolt of silk production from Deer in the Animal Shelter (assumed from the other Shelter books)",
+   "max_level": 5,
+   "player_current": 0,
+   "shelf": "Shelter tab, row 3, 1st book (row lock label 0/10)",
+   "levels_not_seen": "1-5",
+   "seen": "17 Dec 2026 IMG_4183"
+  }
  }
 }
