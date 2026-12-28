@@ -1,7 +1,7 @@
 {
- "_note": "Cruise card rules, version 2 (2 Nov 2026). Not game data: a pattern read from the card list, used for SEEN / PREDICTED badges. Every value carries a state: seen, seen_time_inferred, predicted or unknown. Source: claude/CRUISE_LADDERS_CONFIRMED_2nov.md and cruise_cards_clean_30oct.json. Version 3 (7 Nov 2026): gaps filled from the koszz Cruise Ship sheet (non-red numbers only; red ones left out) and a Hammock card. Where our number and the sheet differ, ours is kept. Version 4 (8 Nov 2026): hearts/points audit (no points value was a hearts number); unproven 90-point sizes of Copper ore and Ostrich feed removed; Bamboo rice x30 added; Cotton yarn 1h30m confirmed on cards. Version 4.1 (16 Nov 2026): Longcase clock biggest card x53 (3h) from a card screenshot. 16 Nov 14:30: Jo's cards confirm Longcase clock x24 and Bread x266 times; market boat baskets 18h. Version 4.2 (28 Dec 2026): Teddy bear, Toy carousel and Tin soldier added; Cup of coffee x30; Quilt sizes replaced (changed by the Dec 2026 game update).",
+ "_note": "Cruise card rules, version 2 (2 Nov 2026). Not game data: a pattern read from the card list, used for SEEN / PREDICTED badges. Every value carries a state: seen, seen_time_inferred, predicted or unknown. Source: claude/CRUISE_LADDERS_CONFIRMED_2nov.md and cruise_cards_clean_30oct.json. Version 3 (7 Nov 2026): gaps filled from the koszz Cruise Ship sheet (non-red numbers only; red ones left out) and a Hammock card. Where our number and the sheet differ, ours is kept. Version 4 (8 Nov 2026): hearts/points audit (no points value was a hearts number); unproven 90-point sizes of Copper ore and Ostrich feed removed; Bamboo rice x30 added; Cotton yarn 1h30m confirmed on cards. Version 4.1 (16 Nov 2026): Longcase clock biggest card x53 (3h) from a card screenshot. 16 Nov 14:30: Jo's cards confirm Longcase clock x24 and Bread x266 times; market boat baskets 18h. Version 4.2 (28 Dec 2026): Teddy bear, Toy carousel and Tin soldier added; Cup of coffee x30; Quilt sizes replaced (changed by the Dec 2026 game update). Version 4.3 (28 Dec 2026): Quilt x50 put back and x263 seen; Teddy bear x75.",
  "version": 4,
- "updated": "2026-12-28 21:30",
+ "updated": "2026-12-28 23:40",
  "time_base_points": {
   "150": 90,
   "180": 108,
@@ -2325,9 +2325,10 @@
    "kind": "lookup",
    "steps": {
     "1.0": {
-     "amount": null,
+     "amount": 50,
      "points": 864,
-     "state": "unknown"
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
     },
     "1.1": {
      "amount": null,
@@ -2353,12 +2354,12 @@
     "1.5": {
      "amount": 263,
      "points": 1296,
-     "state": "seen_unchecked",
-     "source": "typed in Discord chat 28 Dec 2026, no card seen"
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
     }
    },
    "notes": [
-    "Amounts changed with the Dec 2026 game update: x100 was 1,037 points in Oct, x120 on 28 Dec. The Oct sizes (50/864, 50/950, 100/1,037, 100/1,123) were removed in test 237."
+    "The Dec 2026 game update changed SOME quilt sizes: 1,037 points went from x100 (Oct) to x120 (28 Dec). x50 / 864 is unchanged (card 28 Dec). The Oct sizes 50/950 and 100/1,123 have not been seen since, so they are left out."
    ]
   },
   "teddy_bear": {
@@ -2381,9 +2382,10 @@
      "source": "card screenshot, 28 Dec 2026"
     },
     "1.2": {
-     "amount": null,
+     "amount": 75,
      "points": 259,
-     "state": "unknown"
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
     },
     "1.3": {
      "amount": 90,
