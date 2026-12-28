@@ -1,7 +1,7 @@
 {
- "_note": "Cruise card rules, version 2 (2 Nov 2026). Not game data: a pattern read from the card list, used for SEEN / PREDICTED badges. Every value carries a state: seen, seen_time_inferred, predicted or unknown. Source: claude/CRUISE_LADDERS_CONFIRMED_2nov.md and cruise_cards_clean_30oct.json. Version 3 (7 Nov 2026): gaps filled from the koszz Cruise Ship sheet (non-red numbers only; red ones left out) and a Hammock card. Where our number and the sheet differ, ours is kept. Version 4 (8 Nov 2026): hearts/points audit (no points value was a hearts number); unproven 90-point sizes of Copper ore and Ostrich feed removed; Bamboo rice x30 added; Cotton yarn 1h30m confirmed on cards. Version 4.1 (16 Nov 2026): Longcase clock biggest card x53 (3h) from a card screenshot. 16 Nov 14:30: Jo's cards confirm Longcase clock x24 and Bread x266 times; market boat baskets 18h.",
+ "_note": "Cruise card rules, version 2 (2 Nov 2026). Not game data: a pattern read from the card list, used for SEEN / PREDICTED badges. Every value carries a state: seen, seen_time_inferred, predicted or unknown. Source: claude/CRUISE_LADDERS_CONFIRMED_2nov.md and cruise_cards_clean_30oct.json. Version 3 (7 Nov 2026): gaps filled from the koszz Cruise Ship sheet (non-red numbers only; red ones left out) and a Hammock card. Where our number and the sheet differ, ours is kept. Version 4 (8 Nov 2026): hearts/points audit (no points value was a hearts number); unproven 90-point sizes of Copper ore and Ostrich feed removed; Bamboo rice x30 added; Cotton yarn 1h30m confirmed on cards. Version 4.1 (16 Nov 2026): Longcase clock biggest card x53 (3h) from a card screenshot. 16 Nov 14:30: Jo's cards confirm Longcase clock x24 and Bread x266 times; market boat baskets 18h. Version 4.2 (28 Dec 2026): Teddy bear, Toy carousel and Tin soldier added; Cup of coffee x30; Quilt sizes replaced (changed by the Dec 2026 game update).",
  "version": 4,
- "updated": "2026-11-16 14:30",
+ "updated": "2026-12-28 21:30",
  "time_base_points": {
   "150": 90,
   "180": 108,
@@ -980,9 +980,10 @@
    "kind": "lookup",
    "steps": {
     "1.0": {
-     "amount": null,
+     "amount": 30,
      "points": 216,
-     "state": "unknown"
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
     },
     "1.1": {
      "amount": 66,
@@ -2322,29 +2323,175 @@
    "time_state": "seen",
    "ladder": null,
    "kind": "lookup",
-   "steps": null,
-   "notes": [],
-   "lookup": [
-    {
-     "amount": 50,
+   "steps": {
+    "1.0": {
+     "amount": null,
      "points": 864,
-     "time": "24h"
+     "state": "unknown"
     },
-    {
-     "amount": 50,
+    "1.1": {
+     "amount": null,
      "points": 950,
-     "time": "24h"
+     "state": "unknown"
     },
-    {
-     "amount": 100,
+    "1.2": {
+     "amount": 120,
      "points": 1037,
-     "time": "24h"
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
     },
-    {
-     "amount": 100,
+    "1.3": {
+     "amount": null,
      "points": 1123,
-     "time": "24h"
+     "state": "unknown"
+    },
+    "1.4": {
+     "amount": null,
+     "points": 1210,
+     "state": "unknown"
+    },
+    "1.5": {
+     "amount": 263,
+     "points": 1296,
+     "state": "seen_unchecked",
+     "source": "typed in Discord chat 28 Dec 2026, no card seen"
     }
+   },
+   "notes": [
+    "Amounts changed with the Dec 2026 game update: x100 was 1,037 points in Oct, x120 on 28 Dec. The Oct sizes (50/864, 50/950, 100/1,037, 100/1,123) were removed in test 237."
+   ]
+  },
+  "teddy_bear": {
+   "name": "Teddy bear",
+   "time_min": 360,
+   "time_state": "seen",
+   "ladder": "p216",
+   "kind": "lookup",
+   "steps": {
+    "1.0": {
+     "amount": 30,
+     "points": 216,
+     "state": "seen_unchecked",
+     "source": "typed in Discord chat 28 Dec 2026, no card seen"
+    },
+    "1.1": {
+     "amount": 60,
+     "points": 238,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.2": {
+     "amount": null,
+     "points": 259,
+     "state": "unknown"
+    },
+    "1.3": {
+     "amount": 90,
+     "points": 281,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.4": {
+     "amount": 120,
+     "points": 302,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.5": {
+     "amount": 150,
+     "points": 324,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    }
+   },
+   "notes": []
+  },
+  "toy_carousel": {
+   "name": "Toy carousel",
+   "time_min": 1440,
+   "time_state": "seen",
+   "ladder": null,
+   "kind": "lookup",
+   "steps": {
+    "1.0": {
+     "amount": null,
+     "points": 864,
+     "state": "unknown"
+    },
+    "1.1": {
+     "amount": 35,
+     "points": 950,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.2": {
+     "amount": 40,
+     "points": 1037,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.3": {
+     "amount": 45,
+     "points": 1123,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.4": {
+     "amount": 80,
+     "points": 1210,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.5": {
+     "amount": 120,
+     "points": 1296,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    }
+   },
+   "notes": []
+  },
+  "tin_soldier": {
+   "name": "Tin soldier",
+   "time_min": 90,
+   "time_state": "seen",
+   "ladder": null,
+   "kind": "lookup",
+   "steps": {
+    "1.0": {
+     "amount": 40,
+     "points": 54,
+     "state": "seen",
+     "source": "card screenshot, 28 Dec 2026"
+    },
+    "1.1": {
+     "amount": null,
+     "points": 59,
+     "state": "unknown"
+    },
+    "1.2": {
+     "amount": null,
+     "points": 65,
+     "state": "unknown"
+    },
+    "1.3": {
+     "amount": null,
+     "points": 70,
+     "state": "unknown"
+    },
+    "1.4": {
+     "amount": null,
+     "points": 76,
+     "state": "unknown"
+    },
+    "1.5": {
+     "amount": null,
+     "points": 81,
+     "state": "unknown"
+    }
+   },
+   "notes": [
+    "Points above 54 are worked out (54 x step), not seen."
    ]
   },
   "rice": {

@@ -89,15 +89,22 @@
   {"product":"Copper sheets","amount":196,"points":454,"time_limit":"9h","time_h":9,"time_status":"typed_by_jo","building":"Tropicalis · Copper forge","type":"product","note":"Typed on the page 30 Oct. Conflict: same amount and points as Gold sheets 196/454 which was seen at 18h. Product or time may be mistyped. Needs your eye"},
   {"product":"Poncho","amount":288,"points":389,"time_limit":"9h","time_h":9,"time_status":"typed_by_jo","building":"Tropicalis · Seamstress","type":"product","note":"Typed on the page 30 Oct. Amount 288 doesn't match: rule predicts 144 (120 x 1.2)"},
   {"product":"Copper sheets","amount":104,"points":421,"time_limit":"9h","time_h":9,"time_status":"typed_by_jo","building":"Tropicalis · Copper forge","type":"product","note":"Typed on the page 30 Oct with time '9' and no unit. 9h assumed, not confirmed"},
-  {"product":"Quilt","amount":50,"points":864,"time_limit":"24h","time_h":24,"time_status":"typed_by_jo","building":"Haven · Tailor","type":"product","note":"Typed on the page 30 Oct. Guild comments say 50 quilts is 950; both kept, not merged. 864 is the lowest quilt value seen"},
   {"product":"Gold ingot, 162 points","amount":"?","points":162,"time_limit":null,"time_h":null,"time_status":"unknown","building":"Jade · Foundry","type":"product_unopened","note":"Same icon as the other gold ingot cards. Amount and time not seen"},
   {"product":"Milk rice, 562 points","amount":"?","points":562,"time_limit":null,"time_h":null,"time_status":"unknown","building":"Jade · Food stand","type":"product_unopened","note":"Named milk rice earlier. The 562 tile in the 30 Oct 23:46 screenshots is Marimba x104, so this may be a mix-up. Needs your eye"},
-  {"product":"Quilt","amount":"?","points":"?","time_limit":null,"time_h":null,"time_status":"unknown","building":"Haven · Tailor","type":"product_unopened","note":"Locked until Level 58"}
+  {"product":"Quilt","amount":120,"points":1037,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Tailor","type":"product","note":"28 Dec, card screenshot. Was x100 for these points in Oct: amounts changed with the Dec 2026 game update"},
+  {"product":"Cup of coffee","amount":30,"points":216,"time_limit":"6h","time_h":6,"time_status":"seen_on_card","building":"Tropicalis · Coffee brewery","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Teddy bear","amount":60,"points":238,"time_limit":"6h","time_h":6,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Teddy bear","amount":90,"points":281,"time_limit":"6h","time_h":6,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Teddy bear","amount":120,"points":302,"time_limit":"6h","time_h":6,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Teddy bear","amount":150,"points":324,"time_limit":"6h","time_h":6,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Toy carousel","amount":35,"points":950,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Toy carousel","amount":40,"points":1037,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Toy carousel","amount":45,"points":1123,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Toy carousel","amount":80,"points":1210,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Toy carousel","amount":120,"points":1296,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Tin soldier","amount":40,"points":54,"time_limit":"1h30m","time_h":1.5,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."}
  ],
  "guild_reported": [
-  {"product":"Quilt","amount":100,"points":1123,"time_limit":"24h","time_h":24,"time_status":"inferred_from_comments","building":"Haven · Tailor","type":"guild_reported","note":"30 Oct. Seen on a screenshot of a guildmate's collect screen (hearts 691). Time on that screen was 22h 4m, probably time left. Comments say the quilts had a day to complete, so 24h is inferred, not seen"},
-  {"product":"Quilt","amount":100,"points":1037,"time_limit":"24h","time_h":24,"time_status":"inferred_from_comments","building":"Haven · Tailor","type":"guild_reported","note":"30 Oct, from a comment. Time shown was 15h 36m, probably time left. Hearts 604. 24h inferred from comments, not seen"},
-  {"product":"Quilt","amount":50,"points":950,"time_limit":"24h","time_h":24,"time_status":"inferred_from_comments","building":"Haven · Tailor","type":"guild_reported","note":"Reported in guild chat 29 Oct as 'blankets', and again in comments 30 Oct as 50 quilts always 950. 24h inferred. Conflicts with your typed 50/864"}
  ],
  "other_tasks": [
   {"product":"Send planes","amount":6,"points":300,"time_limit":"9h","time_h":9,"time_status":"seen_on_card","building":null,"type":"other_task","note":"29 Oct. Two cards on the board"},
