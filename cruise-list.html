@@ -64,7 +64,8 @@ details ul{margin:2px 0 4px;padding-left:18px}details li{margin:3px 0}
 <h1>Cruise list</h1>
 <p>Every Cruise task size seen so far, with its time limit, points and what it is made from.</p>
 <p class="note">Some amounts changed in the December 2026 game update, so always go by the card in your game. <span class="em"><a id="mail1" href="#">Seen something different? Email a screenshot</a></span></p>
-<p><a href="./#cruise">Open the calculator</a> to see which ones your own buildings can do.</p>
+<p><a href="./#cruise">Open the calculator</a> to see which tasks your own buildings can do.</p>
+<p><b>What is a batch?</b> It is what one building makes each time you start it. Bigger tasks can need more than one batch. The numbers here are the same for every player, but how many batches <b>you</b> need depends on your own buildings.</p>
 <div class="f">
 <label>Find a product<input id="q" type="search" placeholder="e.g. carrots" autocomplete="off"></label>
 <fieldset><legend>Island</legend><div class="b" id="isl"></div></fieldset>
@@ -90,7 +91,7 @@ var MAIL=function(sub){return 'mailto:hello.ojmaestro@gmail.com?subject='+encode
 $('mail1').href=$('mail2').href=MAIL('Cruise list: something different');
 var MANY={feather:'feathers',cup_of_coffee:'cups of coffee',silk_cocoon:'silk cocoons',bolt_of_silk:'bolts of silk',gold_ingot:'gold ingots',copper_ingot:'copper ingots',iron_ingot:'iron ingots',cotton_roll:'cotton rolls'};
 var low=function(id){return MANY[id]||id.replace(/_/g,' ')},cap=function(t){return t.charAt(0).toUpperCase()+t.slice(1)},IN={};
-/* what one go uses. Amounts are shown only where the game uses the same amount at every level; otherwise names only */
+/* what one batch uses. Amounts are shown only where the game uses the same amount at every level; otherwise names only */
 function inputs(I){I.forEach(function(d){(d.producers||[]).forEach(function(p){(p.tables||[]).forEach(function(t){
   var id=t.product_id;if(!id||(t.mode&&t.mode!=='none'&&t.mode!=='regular')||IN[id])return;var sets=[];
   (function walk(o){if(Array.isArray(o))o.forEach(walk);else if(o&&typeof o==='object'){if(Array.isArray(o.inputs))sets.push(o.inputs);Object.keys(o).forEach(function(k){if(k!=='inputs')walk(o[k])})}})(t);
@@ -101,7 +102,7 @@ var uses=function(id){return and(IN[id].map(function(x){return (x.q?'<b>'+nf(x.q
 function madeFrom(o){if(o.id==='manure')return '<p class="mk">Comes from your cows, ostriches and goats, so keep them fed.</p>';if(!IN[o.id])return '';
   var fixed=IN[o.id].every(function(x){return x.q}),seen={},q=IN[o.id].map(function(x){return x.id}),li=[];seen[o.id]=1;
   while(q.length){var i=q.shift();if(seen[i])continue;seen[i]=1;if(i==='manure')li.push('Manure: from your cows, ostriches and goats');else if(IN[i]){li.push(cap(low(i))+': made from '+uses(i));IN[i].forEach(function(x){q.push(x.id)})}}
-  return '<p class="mk">'+(fixed?'Each go uses ':'Made from ')+uses(o.id)+(fixed?'':' <span class="sub">(how much depends on your building)</span>')+'.</p>'+(li.length?'<details><summary>What you need to make those</summary><ul>'+li.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><p class="sub m">Numbers are for one go of one building.</p></details>':'')}
+  return '<p class="mk">'+(fixed?'Each batch uses ':'Made from ')+uses(o.id)+(fixed?'':' <span class="sub">(how much depends on your building\'s level)</span>')+'.</p>'+(li.length?'<details><summary>What you need to make those</summary><ul>'+li.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><p class="sub m">Numbers are for one batch from one building.</p></details>':'')}
 function build(R,C,I){inputs(I);
   var where={};['haven','tropicalis','jade'].forEach(function(k,i){(I[i].producers||[]).forEach(function(p){(p.tables||[]).forEach(function(t){var a=where[t.product_id]=where[t.product_id]||[];if(a.indexOf(k)<0)a.push(k)})})});
   var D={},add=function(id,name,min,a,pt,chk){var o=D[id]=D[id]||{id:id,name:name,min:min||0,s:[],un:0};if(!o.min&&min)o.min=min;if(typeof a!=='number'||typeof pt!=='number')return;var e=o.s.filter(function(x){return x.a===a&&x.p===pt})[0];if(e){if(!chk)e.c=false}else o.s.push({a:a,p:pt,c:!!chk})};
