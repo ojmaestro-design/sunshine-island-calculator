@@ -104,6 +104,7 @@
   {"product":"Toy carousel","amount":45,"points":1123,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
   {"product":"Toy carousel","amount":80,"points":1210,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
   {"product":"Toy carousel","amount":120,"points":1296,"time_limit":"24h","time_h":24,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."},
+  {"product":"Tin soldier","amount":50,"points":65,"time_limit":"1h30m","time_h":1.5,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"30 Dec, card screenshot."},
   {"product":"Tin soldier","amount":40,"points":54,"time_limit":"1h30m","time_h":1.5,"time_status":"seen_on_card","building":"Haven · Toymaker","type":"product","note":"28 Dec, card screenshot."}
  ],
  "guild_reported": [
